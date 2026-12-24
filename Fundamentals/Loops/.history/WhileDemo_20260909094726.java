@@ -1,0 +1,11 @@
+public class WhileDemo {
+    public static void main(String[] args) {
+        // Correct password मिळेपर्यंत user ला password विचारायचा आहे.
+        // condition -> True cha v4 kru
+        // "admin123" == "admin123" True
+        // "nilesh123" == "admin123" True
+
+        String password = "";
+
+    }
+}

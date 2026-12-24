@@ -1,0 +1,2 @@
+- T किंवा E: एका प्रकारचा Element Store करणाऱ्या Collections साठी.
+- K आणि V: Key-Value Pair मध्ये काम करणाऱ्या Collections साठी.

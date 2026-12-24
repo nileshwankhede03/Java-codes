@@ -1,0 +1,16 @@
+public class Traverse2DArray {
+    public static void main(String[] args) {
+        int[][] grid = {
+                { 1, 2 },
+                { 4, 5 },
+                { 7, 8 }
+        };
+
+        System.out.println(grid.length); // 3 for outer
+        for (int i = 0; i < grid.length; i++) {
+            for (int j = 0; j < grid[i].length; j++) {
+                System.out.println();
+            }
+        }
+    }
+}

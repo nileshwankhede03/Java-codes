@@ -1,0 +1,9 @@
+संपूर्ण Set Family एका नजरेत
+
+Feature	                  HashSet	                    LinkedHashSet	                    TreeSet
+Duplicate Elements	        नाही	                            नाही	नाही
+Ordering	No Guarantee	Insertion Order	Sorted Order
+Internal Structure	HashMap	LinkedHashMap	TreeMap
+Data Structure	Hash Table	Hash Table + Linked List	Red-Black Tree
+Add / Remove / Contains	Average O(1)	Average O(1)	O(log n)
+Custom Object Requirement	equals() + hashCode()	equals() + hashCode()	Comparable किंवा Comparator

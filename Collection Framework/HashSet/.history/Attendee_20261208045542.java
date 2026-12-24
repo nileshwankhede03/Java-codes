@@ -1,0 +1,20 @@
+import java.util.*;
+
+public class Attendee {
+    String name, email;
+
+    Attendee(String name, String email) {
+        this.name = name;
+        this.email = email;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if(this == o) return true;
+        if(!(o instanceof Attendee))
+    }
+
+    public static void main(String[] args) {
+
+    }
+}

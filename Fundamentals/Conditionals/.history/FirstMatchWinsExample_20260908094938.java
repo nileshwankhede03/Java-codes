@@ -1,0 +1,11 @@
+public class FirstMatchWinsExample {
+    static boolean checkA(){
+        System.out.println("checking A");
+        return true;
+    }
+
+    static boolean checkB()
+    public static void main(String[] args) {
+        
+    }
+}

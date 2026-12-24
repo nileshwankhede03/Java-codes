@@ -1,0 +1,11 @@
+- Arrays.sort(array) ही Method Primitive Array ला Ascending Order (चढत्या क्रमाने) Sort करते. ती Dual-Pivot Quicksort चा वापर करते. मूळ Array मध्येच बदल होत असल्यामुळे ही Method काहीही Return करत नाही (void).
+
+- Object Array चे Sorting: String[] किंवा Custom Class च्या Array चे Sorting करण्यासाठी Comparable Interface मधील compareTo() Method वापरली जाऊ शकते. ही Method त्या Class चा Natural Order ठरवते.
+
+- Comparator: Class च्या बाहेरून Custom Sorting Order ठरवण्यासाठी Comparator वापरतात. त्यामुळे एकाच Objects ना वेगवेगळ्या नियमांनुसार Sort करता येते.
+
+- Descending Order: Arrays.sort() मध्ये थेट Descending Mode उपलब्ध नाही. Object Arrays साठी Comparator.reverseOrder() किंवा .reversed() वापरता येते. Primitive Arrays साठी आधी Ascending Order मध्ये Sort करून Array उलटा करू शकतो किंवा Wrapper Types वापरून Comparator लावू शकतो.
+
+- Time Complexity आणि Stability: Primitive आणि Object Arrays चे Sorting सामान्यतः \(O(n \log n)\) वेळेत होते. Object Array चे Sorting Stable असते. म्हणजे Sorting च्या दृष्टीने समान असलेल्या Elements चा मूळ Relative Order कायम राहतो.
+
+- 2D Array चे Column नुसार Sorting: Comparator वापरून प्रत्येक Row मधील ठरावीक Column ची तुलना करता येते. यामुळे संपूर्ण Rows चा क्रम बदलतो; प्रत्येक Row मधील Elements चा अंतर्गत क्रम बदलत नाही.

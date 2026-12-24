@@ -1,0 +1,20 @@
+// The Bug: HashSet Without equals() and hashCode()
+
+import java.util.*;
+
+public class Point {
+    int x, y;
+
+    Point(int x, int y) {
+        this.x = x;
+        this.y = y;
+    }
+
+    // No equals() or hashCode() override, both are inherited from Object.
+
+    public static void main(String[] args) {
+        Set<Point> points = new HashSet<>();
+
+        points.add(new Point(3, 0))
+    }
+}

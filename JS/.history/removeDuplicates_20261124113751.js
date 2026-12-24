@@ -1,0 +1,13 @@
+function removeDuplicates(arr) {
+  let result = [];
+  let map = new Map();
+
+  for (let i = 0; i < arr.length; i++) {
+    if (!map.has(arr[i])) {
+      map.set(arr[i], true);
+    }
+  }
+
+  return result;
+}
+console.log(removeDuplicates([1, 2, 2, 3, 4, 3, 5]));

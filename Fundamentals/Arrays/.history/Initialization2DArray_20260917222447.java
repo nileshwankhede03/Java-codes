@@ -1,0 +1,8 @@
+
+// Just like a one-dimensional array, a 2D array can be filled with real starting values in three equivalent ways. The nested form simply wraps one set of curly braces inside another, one inner group per row.
+
+public class Initialization2DArray {
+    public static void main(String[] args) {
+        
+    }
+}

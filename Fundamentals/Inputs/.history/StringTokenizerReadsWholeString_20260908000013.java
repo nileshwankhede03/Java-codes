@@ -1,0 +1,19 @@
+// Easy Visual 🧠
+// Input:
+
+// Alice␣␣␣␣25␣␣3.6
+//         ↓
+// StringTokenizer
+//         ↓
+// Alice | 25 | 3.6
+// Main Rule 🔥
+
+// StringTokenizer मध्ये continuous whitespace automatically एक separator म्हणून treat होते.
+
+// म्हणून user ने accidentally 2, 3 किंवा 10 spaces दिल्या तरी tokens मध्ये empty value तयार होत नाही.
+
+public class StringTokenizerReadsWholeString {
+    public static void main(String[] args) {
+        StringTokenizer tokenizer = new StringT
+    }
+}

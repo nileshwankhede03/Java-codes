@@ -1,0 +1,7 @@
+/**
+ * Arithematic
+ */
+public class Arithematic {
+
+    
+}

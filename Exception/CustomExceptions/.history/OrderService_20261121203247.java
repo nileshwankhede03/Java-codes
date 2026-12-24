@@ -1,0 +1,6 @@
+
+class OrderNotFoundException extends Exception { // checked
+    OrderNotFoundException(String msg){
+        su
+    }
+}

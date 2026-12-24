@@ -1,0 +1,13 @@
+/*
+Removing Whitespace: trim() and strip()
+
+trim() removes any leading and trailing characters whose code point is less than or equal to U+0020, which covers the ordinary ASCII space along with a handful of control characters, but nothing beyond that.
+
+strip(), added in Java 11, is the more correct, Unicode aware replacement, it removes anything Character.isWhitespace() considers whitespace, which includes a broader range of Unicode space characters that trim() simply does not recognize. stripLeading() and stripTrailing() do the same thing but from only one side.
+
+*/
+public class Topic5 {
+    public static void main(String[] args) {
+
+    }
+}

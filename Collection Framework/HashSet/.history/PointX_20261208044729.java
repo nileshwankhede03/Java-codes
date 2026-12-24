@@ -1,0 +1,19 @@
+import java.util.*;
+
+public class PointX {
+    int x, y;
+
+    PointX(int x, int y) {
+        this.x = x;
+        this.y = y;
+    }
+
+    @Override
+    public boolean equals(Object o){
+        return this.x
+    }
+
+    public static void main(String[] args) {
+        Set<PointX> points = new HashSet<>();
+    }
+}

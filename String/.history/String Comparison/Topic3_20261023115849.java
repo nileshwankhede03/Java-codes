@@ -1,0 +1,8 @@
+
+// .equalsIgnoreCase(): Content Comparison Without Case Sensitivity
+
+public class Topic3 {
+    public static void main(String[] args) {
+        Str
+    }
+}

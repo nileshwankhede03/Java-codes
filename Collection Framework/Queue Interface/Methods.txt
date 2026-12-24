@@ -1,0 +1,11 @@
+1. Special Value Return करणाऱ्या Methods:
+- offer() – Queue मध्ये Element Insert करते.
+- poll() – Head वरील Element Remove करून Return करते.
+- peek() – Head वरील Element फक्त पाहते, Remove करत नाही.
+
+2. Exception Throw करणाऱ्या Methods:
+- add() – Queue मध्ये Element Insert करते.
+- remove() – Head वरील Element Remove करून Return करते.
+- element() – Head वरील Element फक्त पाहते, Remove करत नाही.
+
+1 method Exception Throw karen tar other Special value like false or null

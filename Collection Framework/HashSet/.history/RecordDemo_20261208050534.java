@@ -1,0 +1,6 @@
+
+/**
+ * RecordDemo
+ */
+public record RecordDemo() {
+}

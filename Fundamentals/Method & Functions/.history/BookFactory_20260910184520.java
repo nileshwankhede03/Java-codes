@@ -1,0 +1,18 @@
+public class BookFactory {
+
+    public static class Book {
+        String title;
+
+        Book(String title) {
+            this.title = title;
+        }
+    }
+
+    public static Book createBook(String title) {
+        return new Book(title);
+    }
+
+    public static void main(String[] args) {
+        createBook("Clean Code");
+    }
+}

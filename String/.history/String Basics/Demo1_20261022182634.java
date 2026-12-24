@@ -1,0 +1,9 @@
+// length() — String मधील Characters ची संख्या देते.
+// charAt(0) — Index 0 वरील Character देते.
+// substring(1) — Index 1 पासून शेवटपर्यंतचा भाग देते.
+
+public class Demo1 {
+    public static void main(String[] args) {
+        String 
+    }
+}

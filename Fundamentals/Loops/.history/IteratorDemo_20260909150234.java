@@ -1,0 +1,15 @@
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+
+public class IteratorDemo {
+    public static void main(String[] args) {
+        List<String> names = new ArrayList<>();
+
+        names.add("Nilesh");
+        names.add("Rahul");
+        names.add("Amit");
+
+        Iterator iterator = new I
+    }
+}

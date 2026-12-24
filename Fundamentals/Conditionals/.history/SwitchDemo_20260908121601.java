@@ -1,0 +1,17 @@
+// जेव्हा अनेक case values साठी एकच code execute करायचा असेल, तेव्हा case labels एकाखाली एक लिहून त्यांच्यामध्ये code किंवा break लिहित नाही. शेवटच्या case नंतर shared code लिहितो. त्यामुळे त्या सर्व cases साठी एकच code execute होतो.
+
+public class SwitchDemo {
+    public static void main(String[] args) {
+        String role = "MANAGER";
+
+        switch (role) {
+            case "MANAGER":
+            case "ADMIN":
+                
+                break;
+        
+            default:
+                break;
+        }
+    }
+}

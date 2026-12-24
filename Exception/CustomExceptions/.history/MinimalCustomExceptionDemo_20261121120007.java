@@ -1,0 +1,14 @@
+
+class InvalidCouponException extends RuntimeException {
+    InvalidCouponException(String message) {
+        super(message);
+    }
+}
+
+public class MinimalCustomExceptionDemo {
+    static void applyCoupon(String code){
+        if(!code.startsWith("SAVE")){
+            throw new InvalidCouponException("Coupon code not recognized")
+        }
+    }
+}

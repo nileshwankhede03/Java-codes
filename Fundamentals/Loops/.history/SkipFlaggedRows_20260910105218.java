@@ -1,0 +1,15 @@
+public class SkipFlaggedRows {
+    public static void main(String[] args) {
+        int[][] data = {
+                { 5, 8, 2 },
+                { 4, -1, 9 },
+                { 7, 3, 6 }
+        };
+
+        for (int i = 0; i < data.length; i++) {
+            for (int j = 0; j < data[i].length; j++) {
+                if(data[i][j])
+            }
+        }
+    }
+}

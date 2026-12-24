@@ -1,0 +1,17 @@
+public class MutateDemo {
+    static class Book {
+        String title;
+
+        Book(String title) {
+            this.title = title;
+        }
+    }
+
+    public static void renameBook(Book myBook) {
+        myBook.title = "Refactoring"; // mutates the shared object's field
+    }
+
+    public static void main(String[] args) {
+
+    }
+}

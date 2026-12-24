@@ -1,0 +1,35 @@
+import java.util.TreeSet;
+
+class Player implements Comparable<Player> {
+    String name;
+    int score;
+
+    Player(String name, int score) {
+        this.name = name;
+        this.score = score;
+    }
+
+    @Override
+    public int compareTo(Player other) {
+        return Integer.compare(this.score, other.score);
+    }
+
+    @Override
+    public String toString() {
+        return "Player [name=" + name + ", score=" + score + "]";
+    }
+
+}
+
+public class Leaderboard {
+    public static void main(String[] args) {
+        TreeSet<Player> board = new TreeSet<>();
+
+        board.add(new Player("Ana", 1450));
+        board.add(new Player("Ben", 1600));
+        board.add(new Player("Cid", 1200));
+
+        System.out.println(board);
+
+    }
+}

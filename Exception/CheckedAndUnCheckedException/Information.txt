@@ -1,0 +1,2 @@
+Checked Exception : mostly comes from outside of program.
+UN-Checked Exception : mostly signal a bug in the code.

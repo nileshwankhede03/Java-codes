@@ -1,0 +1,12 @@
+public class CodeExtensible {
+    // Brittle alternative: checking types explicitly
+    void printAreaBrittle(Object shape) {
+        if (shape instanceof Circle) {
+            Circle c = (Circle) shape;
+            System.out.println(Math.PI * c.radius * c.radius);
+        } else if (shape instanceof Square) {
+            Square sq = (Square) shape;
+            System.out.println(sq.side * sq.side);
+        }
+    }
+}

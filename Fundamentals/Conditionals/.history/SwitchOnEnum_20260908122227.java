@@ -1,0 +1,7 @@
+/**
+ * SwitchOnEnum
+ */
+public class SwitchOnEnum {
+
+    
+}

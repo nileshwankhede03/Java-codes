@@ -1,0 +1,7 @@
+/**
+ * ArrayDeclareSyntax
+ */
+public class ArrayDeclareSyntax {
+
+    
+}

@@ -1,0 +1,13 @@
+public class VarargsDemo {
+    public static void printAll(String... words) {
+        for (String word : words) {
+            System.out.println(word);
+        }
+    }
+
+    public static void main(String[] args) {
+        printAll("one");
+        printAll("one", "two", "three");
+        printAll(); // zero arguments is perfectly legal
+    }
+}

@@ -1,0 +1,7 @@
+/**
+ * MathTools
+ */
+public class MathTools {
+
+    
+}

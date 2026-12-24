@@ -1,0 +1,23 @@
+// Number ko String me convert tab karte hain jab
+
+// User ko display karna ho.
+// Message banana ho.
+// File me text likhna ho.
+
+public class StringTypecast1 {
+    public static void main(String[] args) {
+        // Example 1 (Display)
+        int marks = 91;
+        System.out.println("Marks: " + marks); // Marks: 91
+        // Yaha Java internally 95 ko String bana deta hai.
+
+        // Example 2 (Message)
+        int age = 23;
+        String msg = "Age is : " + age;
+        System.out.println(msg);
+
+        Java gives you two equally common ways...
+Java Number ko String banane ke 2 common ways deta hai.
+
+    }
+}

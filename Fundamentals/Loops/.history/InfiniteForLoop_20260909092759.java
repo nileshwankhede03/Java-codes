@@ -1,0 +1,5 @@
+public class InfiniteForLoop {
+    public static void main(String[] args) {
+        
+    }
+}

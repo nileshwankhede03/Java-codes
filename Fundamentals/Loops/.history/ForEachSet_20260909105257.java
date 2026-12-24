@@ -1,0 +1,7 @@
+import java.util.Set;
+
+public class ForEachSet {
+    public static void main(String[] args) {
+        Set<String> cities = Set.of("Pune", "Mumbai", "Nashik");
+    }
+}

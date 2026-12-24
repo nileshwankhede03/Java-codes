@@ -1,0 +1,9 @@
+// break  → Loop मधून बाहेर पडतो
+// return → Complete method मधून बाहेर पडतो
+
+public class Forloop {
+    
+    public static void main(String[] args) {
+
+    }
+}

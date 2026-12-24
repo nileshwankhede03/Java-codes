@@ -1,0 +1,8 @@
+// The Three Ways to Initialize an Array
+// Form 1: declare, then assign each index individually
+
+public class WaysToCreateArray {
+    public static void main(String[] args) {
+        int[] a
+    }
+}

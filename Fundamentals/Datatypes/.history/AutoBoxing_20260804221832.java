@@ -1,0 +1,49 @@
+
+// Autoboxing & Unboxing Collections (ArrayList, HashMap)
+// Sabse pehle Wrapper Class kya hota hai?
+
+// Har primitive ka ek Wrapper Class hota hai.
+
+// Primitive	  Wrapper Class
+
+// int	            Integer
+// double	        Double
+// char	            Character
+// boolean	        Boolean
+
+// Example int age = 22; (Primitive)
+// Integer age = 22; (Wrapper Object) 
+
+// Java automatically converts between a primitive and its corresponding wrapper class object...
+
+// Java automatically
+// int
+// ↓
+// Integer
+
+// or
+
+// Integer
+// ↓
+// int
+// Tumhe manually nahi karna padta.
+// Converting a primitive to its wrapper object automatically is called autoboxing.
+
+Primitive → Wrapper Object
+
+Automatic
+
+Isko bolte hain
+
+Autoboxing
+
+Example
+
+int x = 10;
+Integer y = x;
+
+public class AutoBoxing {
+    public static void main(String[] args) {
+        
+    }
+}

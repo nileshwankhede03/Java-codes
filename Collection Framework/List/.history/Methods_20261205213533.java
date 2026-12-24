@@ -1,0 +1,14 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class Methods {
+    public static void main(String[] args) {
+        List<String> fruits = new ArrayList<>();
+        fruits.add("Mango");
+        fruits.add("Apple");
+        fruits.add("Mango");
+
+        // add , remove , contains , get(index) , size , isEmpty , 
+
+    }
+}

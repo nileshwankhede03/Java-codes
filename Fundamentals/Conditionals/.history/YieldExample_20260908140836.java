@@ -1,0 +1,8 @@
+public class YieldExample {
+    public static void main(String[] args) {
+        int score = 85;
+        switch(score/10){
+            case 10,9
+        }
+    }
+}

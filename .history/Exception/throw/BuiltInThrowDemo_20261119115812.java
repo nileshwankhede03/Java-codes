@@ -1,0 +1,10 @@
+import java.util.Objects;
+
+public class BuiltInThrowDemo {
+    static void setUsername(String username){
+        Objects.requireNonNull(username cannot be null)
+    }
+    public static void main(String[] args) {
+        setUsername("himanshu");
+    }
+}

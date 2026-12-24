@@ -1,0 +1,20 @@
+public class Overloads {
+
+    public static void show(long x) {
+        System.out.println("long: " + x);
+    }
+
+    public static void show(Integer x) {
+        System.out.println("Integer: " + x);
+    }
+
+    public static void show(int... x) {
+        System.out.println("varargs");
+    }
+
+    public static void main(String[] args) {
+        show(5); // prints "long: 5"
+        // int 5 widens to long before it is ever considered for
+        // boxing to Integer or matching the varargs overload
+    }
+}

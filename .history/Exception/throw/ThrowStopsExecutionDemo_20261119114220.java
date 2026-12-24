@@ -1,0 +1,11 @@
+
+public class ThrowStopsExecutionDemo {
+    static void check(int value) {}
+    public static void main(String[] args) {
+        try {
+            
+        } catch (Exception e) {
+            // TODO: handle exception
+        }
+    }
+}

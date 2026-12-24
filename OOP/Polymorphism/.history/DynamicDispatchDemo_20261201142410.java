@@ -1,0 +1,24 @@
+class Shape {
+    double area() {
+        return 0;
+    }
+}
+
+class Square extends Shape {
+    double side;
+
+    Square(double side) {
+        this.side = side;
+    }
+
+    @Override
+    double area() {
+        return side * side;
+    }
+}
+
+public class DynamicDispatchDemo {
+    public static void main(String[] args) {
+        Sha
+    }
+}

@@ -1,0 +1,18 @@
+
+public class ThrowStopsExecutionDemo {
+    static void check(int value) {
+        System.out.println("Checking : " + value);
+
+        if(value == 0){
+            throw 
+        }
+    }
+
+    public static void main(String[] args) {
+        try {
+            check(0);
+        } catch (ArithmeticException e) {
+            System.out.println("Caught: " + e.getMessage());
+        }
+    }
+}

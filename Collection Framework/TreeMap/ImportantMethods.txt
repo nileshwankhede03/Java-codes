@@ -1,0 +1,17 @@
+5. Important Methods:
+- firstKey() – सर्वांत लहान key मिळवण्यासाठी.
+- lastKey() – सर्वांत मोठी key मिळवण्यासाठी.
+- higherKey() – दिलेल्या key पेक्षा मोठी असलेली पुढची key मिळवण्यासाठी.
+- floorKey() – दिलेल्या key पेक्षा लहान किंवा समान असलेली सर्वांत मोठी key मिळवण्यासाठी.
+
+higherKey() आणि ceilingKey() मधील फरक
+समजा आपल्याकडे 50 ही key आहे.
+- higherKey(50) → 80 (50 पेक्षा strictly मोठी key).
+- ceilingKey(50) → 50 (50 स्वतःसुद्धा चालेल).
+lowerKey() आणि floorKey() मधील फरक
+- lowerKey(50) → 20 (50 पेक्षा strictly लहान key).
+- floorKey(50) → 50 (50 स्वतःसुद्धा चालेल).
+एक महत्त्वाची गोष्ट लक्षात ठेव:
+- higher आणि lower → दिलेली key स्वतः consider करत नाहीत.
+- ceiling आणि floor → दिलेली key स्वतःसुद्धा consider करतात.
+म्हणूनच TreeMap मधील NavigableMap methods वापरून Sorted Keys वर अतिशय सोप्या पद्धतीने navigation करता येते.

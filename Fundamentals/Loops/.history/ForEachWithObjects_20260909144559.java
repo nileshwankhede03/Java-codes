@@ -1,0 +1,3 @@
+public class ForEachWithObjects {
+    ma
+}

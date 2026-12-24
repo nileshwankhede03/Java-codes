@@ -1,0 +1,20 @@
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+public class PageVisitCounter {
+    public static void main(String[] args) {
+        List<String> log = List.of("/home", "/about", "/home", "/pricing", "/home", "/about");
+        Map<String, Integer> visits = new HashMap<>();
+
+        for (String page : log) {
+            int count = visits.getOrDefault(page, 0);
+            visits.put(page, count++);
+        }
+
+        for (Map : visits.entrySet()) {
+            
+        }
+
+    }
+}

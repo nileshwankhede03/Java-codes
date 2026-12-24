@@ -1,0 +1,12 @@
+import java.util.HashMap;
+import java.util.Map;
+
+public class NullKeysAndValue {
+    public static void main(String[] args) {
+        Map<String, String> sessions = new HashMap<>();
+
+        sessions.put(null, "anonymous-session");  // one null key, allowed
+        sessions.put("user42", null);
+        sessions.put("user43", null);
+    }
+}

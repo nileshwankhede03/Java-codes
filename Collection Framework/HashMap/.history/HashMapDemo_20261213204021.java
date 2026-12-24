@@ -1,0 +1,10 @@
+import java.util.HashMap;
+import java.util.Map;
+
+public class HashMapDemo {
+    public static void main(String[] args) {
+        Map<String, Double> prices = new HashMap<>();
+
+        prices.put(null, null)
+    }
+}

@@ -1,0 +1,16 @@
+// 2 ways aahet to create custom Exception
+// 1. Checked Exception (by extending Exception class) COMPILE-TIME
+// 1. UN-Checked Exception (by extending RuntimeException class) RUNTIME-EXCEPTION
+
+class InsufficientBalanceException extends RuntimeException {
+    InsufficientBalanceException(String message){
+        super(message);
+    }
+}
+
+public class CustomThrowDemo {
+    static void withdraw()
+    public static void main(String[] args) {
+        withdraw(100.0,250.0);
+    }
+}

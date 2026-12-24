@@ -1,0 +1,21 @@
+public class OrderValidator {
+    static void validateOrder(int quantity, double price, String customerId) {
+        if (customerId == null || customerId.isBlank()) {
+            throw new IllegalArgumentException("customerId is required");
+        }
+
+        if(quantity <= 0){
+            throw new IllegalArgumentException("quantity must be positive, got " + quantity);
+        }
+
+        
+
+        System.out.println("Order valid: " + quantity + " units at " + price + " for customer " + customerId);
+
+    }
+
+    public static void main(String[] args) {
+        validateOrder(3, 19.99, "cust-101");
+        validateOrder(-1, 19.99, "cust-101");
+    }
+}

@@ -1,0 +1,8 @@
+
+// Format specifier मध्ये % नंतर number लिहिल्यास तो minimum field width सेट करतो.
+👉 म्हणजे output मध्ये त्या value साठी कमीत कमी किती characters ची जागा ठेवायची ते आपण ठरवतो.
+public class FormattedInput {
+    public static void main(String[] args) {
+        
+    }
+}

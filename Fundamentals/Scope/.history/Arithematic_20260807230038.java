@@ -1,0 +1,11 @@
+
+public class Arithematic {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 3;
+
+        System.out.println("Division TRAPS");
+        System.out.println("2 Integers div will cut decimal part");
+        System.out.println(");
+    }    
+}

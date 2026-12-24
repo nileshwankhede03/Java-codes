@@ -1,0 +1,6 @@
+public class PrimitiveDemo {
+    public static void tryToDouble(int n) {
+        n = n * 2;
+        System.out.println("Inside method: " + n);
+    }
+}

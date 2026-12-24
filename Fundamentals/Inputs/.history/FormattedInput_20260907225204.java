@@ -1,0 +1,7 @@
+/**
+ * FormattedInput
+ */
+public class FormattedInput {
+
+    
+}

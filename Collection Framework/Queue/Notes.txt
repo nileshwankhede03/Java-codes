@@ -1,0 +1,2 @@
+Queue's own methods split into two families that behave differently when the queue is empty or full, add(), remove(), and element(), which throw exceptions on failure, and offer(), poll(), and peek(), which return a special value like false or null instead. Both families cover the same three operations, insert, remove, and examine, just with different failure behavior.
+

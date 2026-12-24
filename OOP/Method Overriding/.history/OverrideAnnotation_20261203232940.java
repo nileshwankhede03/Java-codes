@@ -1,0 +1,17 @@
+
+class Animal {
+    void makeSound() {
+        System.out.println("Some generic animal sound");
+    }
+}
+
+class Dog extends Animal {
+    // @Override नाही आणि Method नावात Typing Mistake आहे
+    void makeSond
+}
+
+public class OverrideAnnotation {
+    public static void main(String[] args) {
+
+    }
+}

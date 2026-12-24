@@ -1,0 +1,4 @@
+Operation	        First (Head)	                      Last (Tail)
+Insert	       addFirst(e) / offerFirst(e)	        addLast(e) / offerLast(e)
+Remove	       removeFirst() / pollFirst()	        removeLast() / pollLast()
+Examine	       getFirst() / peekFirst()	            getLast() / peekLast()

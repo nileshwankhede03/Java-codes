@@ -1,0 +1,20 @@
+
+public class EmployeeDemo {
+    static int count = 0; // shared by every Employee object
+    int id;
+
+    EmployeeDemo() {
+        count = count + 1;
+        id = count;
+    }
+
+    public static void main(String[] args) {
+        EmployeeDemo e1 = new EmployeeDemo();
+        EmployeeDemo e2 = new EmployeeDemo();
+        EmployeeDemo e3 = new EmployeeDemo();
+
+        System.out.println(e1.id);
+        System.out.println(e2.id);
+        System.out.println(e1.id);
+    }
+}

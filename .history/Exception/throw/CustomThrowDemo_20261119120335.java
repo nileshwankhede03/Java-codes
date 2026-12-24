@@ -1,0 +1,7 @@
+
+
+public class CustomThrowDemo {
+    public static void main(String[] args) {
+        
+    }
+}

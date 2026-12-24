@@ -1,0 +1,8 @@
+/**
+ * TypeCasting
+ */
+public class TypeCasting 
+{
+
+    
+}
