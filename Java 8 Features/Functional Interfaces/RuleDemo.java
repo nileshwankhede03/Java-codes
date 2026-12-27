@@ -3,29 +3,29 @@ import java.util.*;
 public class RuleDemo {
     static final class Ticket {
         private final String id;
-        private final int ageHours;
+        private final int ageHour;
         private final String queue;
 
-        Ticket(String id, int ageHours, String queue) {
+        Ticket(String id, int ageHour, String queue) {
             this.id = id;
-            this.ageHours = ageHours;
+            this.ageHour = ageHour;
             this.queue = queue;
         }
 
-        public String getId() {
+        public String id() {
             return id;
         }
 
-        public int getAgeHours() {
-            return ageHours;
+        public int ageHour() {
+            return ageHour;
         }
 
-        public String getQueue() {
+        public String queue() {
             return queue;
         }
     }
 
-    // एक abstract method असल्यामुळे lambda संपूर्ण interface ची जागा घेऊ शकतो.
+    // one abstract method, so a lambda can stand in for the whole interface
     @FunctionalInterface
     interface TicketRule {
         boolean applies(Ticket t);
@@ -34,12 +34,11 @@ public class RuleDemo {
     static List<Ticket> pick(List<Ticket> all, TicketRule rule) {
         List<Ticket> hits = new ArrayList<>();
 
-        for (Ticket ticket : all) {
-            if (rule.applies(ticket)) {
-                hits.add(ticket);
+        for (Ticket t : all) {
+            if (rule.applies(t)) {
+                hits.add(t);
             }
         }
-
         return hits;
     }
 
@@ -49,14 +48,12 @@ public class RuleDemo {
                 new Ticket("T-104", 3, "billing"),
                 new Ticket("T-109", 11, "shipping"));
 
-        TicketRule stale = t -> t.getAgeHours() > 8;
+        TicketRule stale = x -> x.ageHour() > 8;
+        TicketRule billing = x -> x.queue().equals("billing");
 
-        TicketRule billing = t -> t.getQueue().equals("billing");
+        System.out.println("stale: " + pick(open, stale).size()); // 2
+        System.out.println("billing: " + pick(open, billing).size()); // 2
+        System.out.println("inline: " + pick(open, x -> x.id().startsWith("T-10")).size()); // 3
 
-        System.out.println("stale   " + pick(open, stale).size());
-
-        System.out.println("billing " + pick(open, billing).size());
-
-        System.out.println("inline  " + pick(open, t -> t.getId().startsWith("T-10")).size());
     }
 }
