@@ -33,6 +33,10 @@ public class ComposeDemo {
             return t -> this.applies(t) && other.applies(t);
         }
 
+        default TicketRule negate() {
+            return t -> !this.applies(t);
+        }
+
         static TicketRule inQueue(String name) {
             return t -> t.queue().equals(name);
         }
@@ -41,5 +45,11 @@ public class ComposeDemo {
     public static void main(String[] args) {
         Ticket t = new Ticket("T-101", 26, "billing");
 
+        TicketRule stale = x -> x.ageHours() > 8;
+        TicketRule escalate = stale.and(TicketRule.inQueue("billing"));
+
+        System.out.println("stale      " + stale.applies(t));
+        System.out.println("escalate   " + escalate.applies(t));
+        System.out.println("not stale  " + stale.negate().applies(t));
     }
 }
