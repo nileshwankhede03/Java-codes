@@ -18,3 +18,11 @@
 एखाद्या method ला call करण्यासाठी lambda expression लिहिण्याऐवजी त्या method चा reference देणे.
 Method Reference साठी Java मध्ये :: operator वापरतात.
 */
+
+/*
+Particular Object	                                    Arbitrary Object
+    t::id	                                        Ticket::id
+   Specific object आधीच ठरलेला	                      Object argument म्हणून येतो
+    Supplier<String>	                            Function<Ticket,String>
+  for specific object                               for all general objects
+*/
